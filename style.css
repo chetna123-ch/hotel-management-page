@@ -1,0 +1,49 @@
+/* ===== Global ===== */
+*{margin:0; padding:0; box-sizing:border-box}
+body{font-family:Arial, sans-serif; background:#fff; color:#333; line-height:1.6}
+.container{max-width:1100px; margin:auto; padding:0 20px}
+h1,h2,h3{text-align:center; margin-bottom:15px}
+.section{padding:60px 0}
+a{text-decoration:none;}
+
+/* ===== Navbar ===== */
+.navbar{background:#0077b6; position:sticky; top:0; z-index:100}
+.nav-inner{display:flex; justify-content:space-between; align-items:center; padding:15px 0}
+.logo{font-size:22px; font-weight:bold; color:#fff}
+.nav-links{list-style:none; display:flex; gap:20px}
+.nav-links a{color:#fff; font-weight:500; padding:6px 12px; border-radius:6px; transition:0.3s}
+.nav-links a:hover{background:#fff; color:#0077b6}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(rgba(0,119,182,0.6),rgba(2,62,138,0.6)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover; 
+color:#fff; text-align:center; padding:100px 20px}
+.hero h1{font-size:42px}
+.hero p{max-width:600px; margin:20px auto}
+.btn{display:inline-block; background:#ff7b00; color:#fff; padding:12px 20px; border-radius:6px; margin-top:10px; transition:0.3s}
+.btn:hover{background:#cc6500}
+
+/* ===== Grid Cards ===== */
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:30px}
+.card{background:#fff; border:1px solid #ddd; border-radius:10px; overflow:hidden; box-shadow:0 4px 8px rgba(0,0,0,0.08); transition:0.3s}
+.card:hover{transform:translateY(-5px); box-shadow:0 8px 16px rgba(0,0,0,0.15)}
+.card img{width:100%; height:200px; object-fit:cover}
+.card h3{margin:15px 0 10px}
+.card p{padding:0 15px 15px; color:#555}
+.price{display:block; text-align:center; font-weight:bold; color:#0077b6; margin-bottom:15px}
+
+/* ===== Colored Section ===== */
+.colored{background:#f8f9fa}
+
+/* ===== About ===== */
+.about-content{display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:center}
+.about-content img{width:100%; border-radius:10px; object-fit:cover}
+.about-content p{text-align:left}
+.about .btn{margin-top:15px}
+
+/* ===== Contact ===== */
+.contact-form{display:flex; flex-direction:column; gap:15px; max-width:600px; margin:auto}
+.contact-form input,.contact-form textarea{padding:12px; border:1px solid #ddd; border-radius:6px; font-size:16px}
+.contact-form button{align-self:center;}
+
+/* ===== Footer ===== */
+.footer{background:#0077b6; text-align:center; padding:20px 0; margin-top:30px; color:#fff}
